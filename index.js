@@ -1,10 +1,10 @@
 let tasaDelDia = 0;
 
 const yogurts = [
-    {id : 1, nombre: "Yogurt de fresa", precioUSD: 2, imagen: "img/Glow21.png"},
-    {id : 2, nombre: "Yogurt de durazno", precioUSD: 2, imagen: "img/Glow21.png"},
-    {id : 3, nombre: "Yogurt de mora", precioUSD: 2, imagen: "img/Glow21.png"},
-    {id : 4, nombre: "Yogurt con frutos secos", precioUSD: 2, imagen: "img/Glow21.png"}
+    {id : 1, nombre: "Yogurt de fresa", precioUSD: 2, imagen: "./img/Glow21.png"},
+    {id : 2, nombre: "Yogurt de durazno", precioUSD: 2, imagen: "./img/Glow21.png"},
+    {id : 3, nombre: "Yogurt de mora", precioUSD: 2, imagen: "./img/Glow21.png"},
+    {id : 4, nombre: "Yogurt con frutos secos", precioUSD: 2, imagen: "./img/Glow21.png"}
 ];
 
 const contenedor = document.getElementById("productos");
