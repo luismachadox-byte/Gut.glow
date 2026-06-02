@@ -1,0 +1,67 @@
+*{
+    background-color: #e2dfa8;
+    list-style: none;
+    text-decoration: none;
+}
+
+#imagenProducto{
+    height: 50vh;
+    width: 50vh;
+}
+
+#card{
+    /*border: solid goldenrod 3px;*/
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 10px;
+}
+
+#productos{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+
+.productos{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+#footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#boton-comprar{
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: #4CAF50; /* Color verde inicial */
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px; /* Bordes redondeados */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); /* Sombra inicial */
+
+    /* Animación suave */
+    transition: all 0.3s ease; 
+}
+
+#boton-comprar:active{
+    background-color: #3e8e41;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    transform: translateY(0); /* Vuelve a su posición original al presionar */
+}
+
+#logo-gutglow{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
